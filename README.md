@@ -19,7 +19,6 @@
 
 ### 💻 My Skills
 
-- ☕ Java
 - 💻 C Programming
 - 🌐 HTML
 - 🎨 CSS
