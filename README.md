@@ -40,14 +40,6 @@
 
 ---
 
-### 📊 GitHub Profile
-
-Thanks for visiting my profile! 😊
-
-**Keep Learning. Keep Building. Keep Growing. 🚀**
-
----
-
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-sinjali-187366432/)
@@ -71,13 +63,13 @@ Thanks for visiting my profile! 😊
 ## 📊 GitHub Stats
 
 <!-- GitHub Stats -->
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&include_all_commits=true)
 
 <!-- GitHub Streak -->
-![GitHub Streak](https://streak-stats.demolab.com/?user=AnKit-SinJali8&theme=dark&hide_border=true&timezone=Asia%2FKathmandu)
+![GitHub Streak](https://streak-stats.demolab.com/?user=AnKit-SinJali8&theme=transparent&hide_border=true&background=00000000&timezone=Asia%2FKathmandu)
 
 <!-- Top Languages -->
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=dark&hide_border=true&langs_count=8)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&langs_count=8)
 
 ---
 
@@ -95,4 +87,6 @@ Thanks for visiting my profile! 😊
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AnKit-SinJali8&color=blue&style=for-the-badge)
 
-<!-- Proudly created for Ankit Sinjali -->
+**Keep Learning. Keep Building. Keep Growing. 🚀**
+
+<!-- Proudly created by Ankit Sinjali -->
