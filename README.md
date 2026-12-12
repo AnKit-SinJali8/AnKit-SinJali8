@@ -12,7 +12,8 @@
 
 
 
-## 📊 GitHub Stats:
+
+## 📊 GitHub Stats
 
 <!-- GitHub Stats -->
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true)
@@ -22,6 +23,10 @@
 
 <!-- Top Languages -->
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=transparent&hide_border=true&langs_count=8)
+
+<!-- Profile Views -->
+![Profile Views](https://komarev.com/ghpvc/?username=AnKit-SinJali8&color=blue&style=flat-square)
+
 
 
 
