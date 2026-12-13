@@ -79,6 +79,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=transparent&hide_border=true" height="180" />
 </p>
 
+---
 
 # ✍️ RANDOM DEVELOPER QUOTE
 
