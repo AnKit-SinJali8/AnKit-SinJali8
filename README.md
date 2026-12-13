@@ -68,16 +68,18 @@
 
 
 
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=transparent&hide_border=true" height="180" />
-  <img src="https://streak-stats.demolab.com?user=AnKit-SinJali8&theme=transparent&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="180" />
+  <img src="https://streak-stats.demolab.com?user=AnKit-SinJali8&background=00000000&hide_border=true" height="180" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=transparent&hide_border=true" height="180" />
 </p>
+
 
 ---
 
