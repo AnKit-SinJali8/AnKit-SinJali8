@@ -67,21 +67,18 @@
 ---
 
 
-# 📊 GITHUB STATISTICS
 
-### 🔥 GitHub Streak
+## 📊 GitHub Analytics
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=AnKit-SinJali8&theme=transparent&hide_border=true&background=00000000&timezone=Asia%2FKathmandu)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=transparent&hide_border=true" height="180" />
+  <img src="https://streak-stats.demolab.com?user=AnKit-SinJali8&theme=transparent&hide_border=true" height="180" />
+</p>
 
-### 📈 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=transparent&hide_border=true" height="180" />
+</p>
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AnKit-SinJali8&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000&include_all_commits=true)
-
-### 🏆 Most Used Languages
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AnKit-SinJali8&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&langs_count=8)
-
----
 
 # ✍️ RANDOM DEVELOPER QUOTE
 
